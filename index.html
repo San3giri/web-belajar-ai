@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Pembelajaran PAI</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 font-sans">
+    <!-- Login Page (tetap sama) -->
+    <div id="login-page" class="min-h-screen flex items-center justify-center">
+        <div class="bg-white p-8 rounded-lg shadow-md w-96">
+            <h2 class="text-2xl font-bold mb-4 text-center">Login</h2>
+            <form id="login-form">
+                <div class="mb-4">
+                    <label class="block text-gray-700">Username</label>
+                    <input type="text" id="username" class="w-full px-3 py-2 border rounded" required>
+                </div>
+                <div class="mb-4">
+                    <label class="block text-gray-700">Password</label>
+                    <input type="password" id="password" class="w-full px-3 py-2 border rounded" required>
+                </div>
+                <div class="mb-4">
+                    <label class="block text-gray-700">Role</label>
+                    <select id="role" class="w-full px-3 py-2 border rounded">
+                        <option value="siswa">Siswa</option>
+                        <option value="guru">Guru</option>
+                        <option value="admin">Admin</option>
+                    </select>
+                </div>
+                <button type="submit" class="w-full bg-blue-500 text-white py-2 rounded hover:bg-blue-600">Login</button>
+            </form>
+            <p id="error-msg" class="text-red-500 mt-4 hidden">Username atau password salah!</p>
+        </div>
+    </div>
+
+    <!-- Dashboard (update dengan materi baru) -->
+    <div id="dashboard" class="hidden min-h-screen p-8">
+        <h1 class="text-3xl font-bold mb-4">Dashboard Pembelajaran PAI</h1>
+
+        <!-- Materi Pembelajaran: Panduan Membuat Video Promosi -->
+        <div class="mb-8 bg-gradient-to-r from-blue-50 to-indigo-100 p-6 rounded-lg shadow-lg border-l-4 border-blue-500">
+            <h2 class="text-xl font-semibold mb-4 text-blue-800">Materi: Membuat Video Promosi Prodi PAI Berbasis Animasi 3D Menggunakan AI</h2>
+            <p>Selamat datang, <span id="user-name"></span>! Panduan ini mengajarkan cara membuat video promosi prodi PAI yang menarik menggunakan animasi 3D dan AI. Cocok untuk siswa, guru, atau admin yang ingin promosikan program studi PAI. Prosesnya mudah, step-by-step, dan menggunakan tools gratis/berbayar.</p>
+            
+            <div class="mt-4 space-y-6">
+                <!-- Pengenalan -->
+                <div class="bg-white p-4 rounded shadow">
+                    <h3 class="text-lg font-bold">1. Pengenalan: Apa Itu Video Promosi Animasi 3D dengan AI?</h3>
+                    <p>Video promosi adalah iklan pendek (30-60 detik) yang menarik calon mahasiswa ke prodi PAI. Menggunakan animasi 3D membuatnya visual dan dinamis, seperti menampilkan mahasiswa belajar Al-Qur'an atau diskusi islami. AI membantu generate elemen otomatis, seperti teks narasi atau efek visual, tanpa skill coding tinggi.</p>
+                    <ul class="list-disc ml-5 mt-2">
+                        <li><strong>Manfaat</strong>: Lebih menarik daripada video statis, mudah dibagikan di media sosial.</li>
+                        <li><strong>Contoh Tema PAI</strong>: "Jadi Guru PAI yang Inspiratif – Belajar Aqidah, Ibadah, dan Akhlak!"</li>
+                        <li><strong>Durasi Pembuatan</strong>: 1-2 jam untuk pemula, menggunakan AI untuk percepat.</li>
+                    </ul>
+                </div>
+                
+                <!-- Alat yang Dibutuhkan -->
+                <div class="bg-white p-4 rounded shadow">
+                    <h3 class="text-lg font-bold">2. Alat yang Dibutuhkan (Gratis/Berbayar)</h3>
+                    <p>Anda butuh software untuk animasi 3D dan AI. Pilih berdasarkan kemampuan komputer Anda.</p>
+                    <ul class="list-disc ml-5 mt-2">
+                        <li><strong>Blender</strong> (Gratis): Software 3D open-source untuk modeling dan animasi. Download di blender.org.</li>
+                        <li><strong>AI Tools</strong>: 
+                            - <strong>Runway ML</strong> (Gratis/Trial): Generate animasi dari teks (misalnya "mahasiswa PAI belajar").
+                            - <strong>Synthesia</strong> (Berbayar, mulai $30/bulan): Buat avatar berbicara dengan AI untuk narasi.
+                            - <strong>Adobe After Effects + AI Plugins</strong> (Berbayar): Untuk efek 3D lanjutan.</li>
+                        <li><strong>Lainnya</strong>: Komputer dengan GPU (untuk rendering cepat), dan editor video seperti DaVinci Resolve (gratis).</li>
+                    </ul>
+                    <p class="mt-2"><em>Tip: Mulai dengan Blender + Runway ML jika budget terbatas.</em></p>
+                </div>
+                
+                <!-- Langkah-Langkah Pembuatan -->
+                <div class="bg-white p-4 rounded shadow">
+                    <h3 class="text-lg font-bold">3. Langkah-Langkah Membuat Video (Step-by-Step)</h3>
+                    <ol class="list-decimal ml-5 mt-2 space-y-2">
+                        <li><strong>Perencanaan Konten</strong>: Tentukan pesan utama (misalnya "Prodi PAI membentuk karakter islami"). Buat skrip sederhana: "Selamat datang di Prodi PAI! Belajar Aqidah, Ibadah, dan Akhlak untuk jadi pemimpin masa depan."</li>
+                        <li><strong>Buat Elemen 3D dengan AI</strong>: Di Runway ML, ketik prompt seperti "animasi 3D mahasiswa Muslim belajar Al-Qur'an di kampus". AI akan generate video dasar. Atau di Blender, buat model sederhana (kubus sebagai Ka'bah, sphere sebagai dunia).</li>
+                        <li><strong>Tambah Narasi dengan AI</strong>: Gunakan Synthesia untuk avatar yang berbicara skrip Anda. Pilih avatar islami (misalnya pria berjubah) dan suara yang tenang.</li>
+                        <li><strong>Animasi dan Efek</strong>: Di Blender, animasikan objek (misalnya teks "PAI" muncul dengan efek cahaya). Tambahkan musik islami gratis dari YouTube Audio Library.</li>
+                        <li><strong>Edit dan Render</strong>: Gabungkan semua di DaVinci Resolve. Render sebagai MP4 (resolusi 1080p). Durasi: 30 detik.</li>
+                        <li><strong>Review dan Publish</strong>: Tonton ulang, bagikan di Instagram/YouTube dengan hashtag #ProdiPAI.</li>
+                    </ol>
+                    <p class="mt-2"><em>Contoh Output: Video dimulai dengan animasi Ka'bah, lalu avatar menjelaskan manfaat PAI, diakhiri dengan teks "Daftar Sekarang!".</em></p>
+                </div>
+                
+                <!-- Tips dan Kesalahan Umum -->
+                <div class="bg-white p-4 rounded shadow">
+                    <h3 class="text-lg font-bold">4. Tips Agar Mudah Dipahami dan Sukses</h3>
+                    <ul class="list-disc ml-5 mt-2">
+                        <li><strong>Jaga Kesederhanaan</strong>: Jangan overkompleks – fokus pada 3-5 elemen utama (misalnya teks, avatar, musik).</li>
+                        <li><strong>Gunakan AI untuk Percepat</strong>: AI seperti Runway bisa generate 80% konten, Anda tinggal edit.</li>
+                        <li><strong>Kesalahan Umum</strong>: Rendering lambat? Kurangi resolusi. AI tidak akurat? Refine prompt (misalnya tambah "realistik, islami").</li>
+                        <li><strong>Inspirasi</strong>: Lihat video promosi universitas di YouTube, seperti dari UIN Jakarta.</li>
+                        <li><strong>Durasi Belajar</strong>: Ikuti tutorial YouTube "Blender for Beginners" (10-15 menit).</li>
+                    </ul>
+                    <p class="mt-2"><em>Bonus: Jika punya ide, tanya AI seperti ChatGPT untuk prompt animasi!</em></p>
+                </div>
+            </div>
+            
+            <!-- Opsi untuk Guru/Admin: Tambah Catatan -->
+            <div class="mt-6" id="add-materi" style="display: none;">
+                <h3 class="text-lg font-bold">Tambah Catatan Materi (untuk Guru/Admin)</h3>
+                <textarea id="new-materi" class="w-full p-2 border rounded" placeholder="Tambahkan tips atau contoh..."></textarea>
+                <button id="save-materi" class="mt-2 bg-green-500 text-white px-4 py-2 rounded">Simpan</button>
+            </div>
+        </div>
+
+        <!-- Video Promosi Prodi PAI -->
+        <div class="mb-8">
+            <h2 class="text-xl font-semibold mb-2">Video Promosi Prodi PAI</h2>
+            <iframe width="100%" height="400" src="https://www.youtube.com/embed/WKZpdv8eIgk" title="Video Promosi Prodi PAI" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen class="rounded mb-4"></iframe>
+            <p class="mt-2">Video promosi Prodi PAI yang menampilkan animasi 3D dengan AI. Lihat panduan di atas untuk membuat video serupa.</p>
+        </div>
+
+        <!-- Button to Evaluation -->
+        <button id="go-to-evaluation" class="mt-4 bg-green-500 text-white px-4 py-2 rounded hover:bg-green-600">Evaluasi Pembelajaran</button>
+
+        <button id="logout" class="mt-4 bg-red-500 text-white px-4 py-2 rounded hover:bg-red-600">Logout</button>
+    </div>
+
+    <!-- Evaluation Page -->
+    <div id="evaluation-page" class="hidden min-h-screen p-8">
+        <h1 class="text-3xl font-bold mb-4">Evaluasi Pembelajaran PAI</h1>
+        <p class="mb-4">Jawab pertanyaan berikut untuk mengevaluasi pemahaman Anda tentang materi membuat video promosi prodi PAI.</p>
+
+        <form id="quiz-form">
+            <div class="mb-4">
+                <label class="block text-gray-700">1. Apa itu video promosi animasi 3D dengan AI?</label>
+                <select id="q1" class="w-full px-3 py-2 border rounded" required>
+                    <option value="">Pilih jawaban</option>
+                    <option value="a">Iklan pendek yang menarik calon mahasiswa ke prodi PAI menggunakan animasi 3D dan AI</option>
+                    <option value="b">Video statis tanpa animasi</option>
+                    <option value="c">Video panjang tentang sejarah PAI</option>
+                </select>
+            </div>
+            <div class="mb-4">
+                <label class="block text-gray-700">2. Alat gratis yang direkomendasikan untuk animasi 3D adalah?</label>
+                <select id="q2" class="w-full px-3 py-2 border rounded" required>
+                    <option value="">Pilih jawaban</option>
+                    <option value="a">Blender</option>
+                    <option value="b">Adobe Premiere</option>
+                    <option value="c">Microsoft Word</option>
+                </select>
+            </div>
+            <div class="mb-4">
+                <label class="block text-gray-700">3. Langkah pertama dalam membuat video adalah?</label>
+                <select id="q3" class="w-full px-3 py-2 border rounded" required>
+                    <option value="">Pilih jawaban</option>
+                    <option value="a">Perencanaan konten</option>
+                    <option value="b">Render video</option>
+                    <option value="c">Upload ke YouTube</option>
+                </select>
+            </div>
+            <div class="mb-4">
+                <label class="block text-gray-700">4. AI tool untuk generate animasi dari teks adalah?</label>
+                <select id="q4" class="w-full px-3 py-2 border rounded" required>
+                    <option value="">Pilih jawaban</option>
+                    <option value="a">Runway ML</option>
+                    <option value="b">Google Docs</option>
+                    <option value="c">Photoshop</option>
+                </select>
+            </div>
+            <div class="mb-4">
+                <label class="block text-gray-700">5. Tips untuk membuat video mudah dipahami adalah?</label>
+                <select id="q5" class="w-full px-3 py-2 border rounded" required>
+                    <option value="">Pilih jawaban</option>
+                    <option value="a">Jaga kesederhanaan dan fokus pada elemen utama</option>
+                    <option value="b">Tambahkan banyak efek kompleks</option>
+                    <option value="c">Buat durasi lebih dari 5 menit</option>
+                </select>
+            </div>
+            <button type="submit" class="w-full bg-blue-500 text-white py-2 rounded hover:bg-blue-600">Kirim Jawaban</button>
+        </form>
+
+        <div id="quiz-result" class="mt-4 hidden">
+            <h2 class="text-xl font-bold">Hasil Evaluasi</h2>
+            <p id="score"></p>
+            <p id="feedback"></p>
+        </div>
+
+        <button id="back-to-dashboard" class="mt-4 bg-gray-500 text-white px-4 py-2 rounded hover:bg-gray-600">Kembali ke Dashboard</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,4 @@
+- [x] Add evaluation page div in index.html with quiz form (questions on PAI material)
+- [x] Add navigation button in dashboard to access evaluation page
+- [x] Update script.js to handle showing/hiding evaluation page
+- [x] Add quiz submission logic, scoring, and results display in script.js
